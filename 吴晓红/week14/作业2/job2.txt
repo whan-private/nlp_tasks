@@ -1,3 +1,0 @@
-pip install akshare matplotlib pandas numpy
-
-python.exe "stock_volatility_chart.py" --code 000001 --days 90 --output result.png
